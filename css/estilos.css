@@ -1,0 +1,133 @@
+/* Estilos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Incluye padding y border en el ancho total */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #e1afcd; 
+    color: #802285; 
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #e5ebcf; 
+    box-shadow: 0 0 15px rgba(222, 25, 183, 0.1);
+}
+
+/* CABECERA y NAVEGACIÓN */
+header {
+    background-color: #d8f1ae; 
+    color: rgb(214, 69, 190);
+    padding-top: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3.5em;
+    padding-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-family: "Impact", "Arial Black", sans-serif;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex; 
+    justify-content: center; 
+    background-color: #c2cf85; 
+}
+
+.main-nav a {
+    color: rgb(197, 123, 185);
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.main-nav a:hover {
+    background-color: #b27da8;
+}
+
+/*  Estilos de Contenido General */
+section {
+    padding: 40px 0;
+
+    scroll-margin-top: 60px; 
+}
+
+.section-title {
+    font-size: 2em;
+    color: #761368;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #bbc693;
+    padding-bottom: 10px;
+}
+
+.device-image {
+    max-width: 50%;
+    height: auto;
+    display: block; 
+    margin: 30px auto;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.benefits-grid {
+    display: grid;
+    /* Diseño adaptable con columnas que se autoajustan */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.benefit-card {
+    background-color: #f7f7f7;
+    border-left: 5px solid #004D9F;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.benefit-card h3 {
+    color: #333;
+    font-size: 1.3em;
+    margin-bottom: 10px;
+}
+
+.content-card ul {
+    list-style-position: inside;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.content-card li {
+    margin-bottom: 8px;
+}
+
+/* Estilo para enlaces externos */
+.external-link {
+    color: #004D9F;
+    text-decoration: none;
+    font-weight: bold;
+}
+.external-link:hover {
+    text-decoration: underline;
+}
+
+/* Pie de Página  */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    margin-top: 40px;
+}
